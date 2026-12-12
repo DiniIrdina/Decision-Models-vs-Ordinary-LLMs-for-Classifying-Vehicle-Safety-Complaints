@@ -1,0 +1,83 @@
+You are helping to annotate vehicle safety complaints sent to the US NHTSA.
+For each complaint, decide for each of six component groups whether the complaint REPORTS a problem in that group.
+
+COMPONENT GROUPS:
+1. ENGINE: Engine or engine-cooling problems.
+2. POWER TRAIN: Transmission, clutch, driveline or electric-drive-unit problems.
+3. SERVICE BRAKES: Conventional braking or ABS problems.
+4. STEERING: Steering-system problems.
+5. ELECTRICAL SYSTEM: Explicitly reported battery, wiring or electronic-system problems.
+6. FORWARD COLLISION AVOIDANCE: Collision-warning or automatic-emergency-braking problems.
+
+GENERAL RULES:
+- A complaint can report problems in several groups, or in none of them.
+- Classify what the complaint reports, not the underlying mechanical cause.
+- A consequence such as a crash or near-collision is not a system problem. For example, a near-crash does not count as FORWARD COLLISION AVOIDANCE unless that system is described as malfunctioning.
+
+LABELS: Yes, No, or Uncertain (only if the text genuinely does not allow a decision).
+EVIDENCE: for every Yes, copy a short quote (a few words) EXACTLY as written in the complaint. Leave the evidence empty for No and Uncertain.
+
+OUTPUT FORMAT: return ONLY a tab-separated table (no code block, no commentary) with this header line, then one line per complaint in the order given. Do not put tabs or line breaks inside a cell.
+ODINO	ENGINE_label	ENGINE_evidence	POWER TRAIN_label	POWER TRAIN_evidence	SERVICE BRAKES_label	SERVICE BRAKES_evidence	STEERING_label	STEERING_evidence	ELECTRICAL SYSTEM_label	ELECTRICAL SYSTEM_evidence	FORWARD COLLISION AVOIDANCE_label	FORWARD COLLISION AVOIDANCE_evidence
+
+COMPLAINTS:
+
+ODINO 11647023:
+Replaced windshield at dealer using factory glass on 8/7/24. Daughter came out of apartment on approximately the 18th of December and the windshield had a horizontal crack from side to side. She did not have anything hit the windshield and there were not dings or stars in it. It appears to be a stress crack from either a defective install or glass.
+
+ODINO 11654591:
+Engine replacement at 13,260 miles due to thrown rods in cylinders 7 and 8 in September 2023. The vehicle is currently at the dealership again at 32,000 miles due to transmission issues. No ETA on replacement parts. Up to date on all maintenance and oil changes.
+
+ODINO 11675332:
+Vehicle will shut off and say shift neutral to start again
+
+ODINO 11674494:
+The contact owns a 2022 Ford Escape. The contact stated that while reversing, there was an abnormal grinding sound coming from the brakes. The vehicle was taken to the dealer; however, no cause for the failure was found. The contact stated that the failure persisted. The vehicle was taken back to the dealer and the brake pads and rotors were replaced; however, the failure persisted. The contact stated that when the weather was humid or it rained, the sound was louder. The contact related the failure to TSB: 23-2308 (Moaning Noise When in Reverse; in cold weather and/or high humidity); however, the vehicle was not included in the TSB. The manufacturer was notified of the failure but offered no assistance. The manufacturer referred the contact to the NHTSA Hotline to report the failure. The failure mileage was approximately 1,000.
+
+ODINO 11700465:
+I was driving in the highway and my steering became so stiff that I could barely turn the wheel.It wasn’t just stiff, It was almost impossible to make a turn unless I use all my strength and turn the wheel with both of my hands. . It made me pull over the car and get it towed to the dealership. This was very dangerous because I couldn’t react to oncoming traffic or make regular turns on the street safely. There is no way people should be driving these cars if the power steering can go down with no warning. I could’ve hit somebody and caused a major accident on the highway. This needs to be recalled.
+
+ODINO 11638359:
+I purchased this car in late February 2024. In late July, without any provocation or incident, the windshield cracked on the driver's side. I took the vehicle to an Acura dealer in Virginia Beach, VA, and asked about replacement. The car was less than six months old, and only had about 4,000 miles on it. The dealer stated to me, after taking a number of photographs, that they (the dealer) would submit this as a warranty claim to Acura. I was notified about two weeks later that he windshield was indeed covered by the warranty and that I could make an appointment in early September to have the windshield replaced. Since then, the appointment has been a constant postponement by the dealer and ACura stating that the part -- iu.e. a new windshield -- is not available. The last notification arrived by email this past week (and I am happy to forward the emall chain to you). I cannot het a response form either the dealer or Acura as to if and when this windshield will be replaced. It has not been six months since I started the process.
+
+ODINO 11769128:
+I have a 2026 Hyundai Kona that I’ve only had for 3 months and it has 7192 miles on it. Today I turned my vehicle on and the screen that displays my mileage, speedometer, gas level, coolant temp gauge, tire pressure monitor, and other safety features was blacked out with the words “NO SIGNAL” in red. I turned my car on and off a couple times and it still said the same thing. Eventually the dash came back on but now it’s randomly shows the dash display and then goes to a completely black screen. I contacted the dealership and have an upcoming appt however I will not be driving the car because I’m not able to gauge what speed I’m going, if I’m running out of gas, or if my car overheats. There were no previous warning signs; no warning light on the dashboard. The Hyundai app states all systems in my car are working fine. The vehicle has not been inspected by the manufacturer, police insurance rep, or anybody else yet.
+
+ODINO 11746143:
+My 2018 Lincoln MKZ began misfiring on startups. Eventually the check engine light came on with a code of P0302. About a week later while driving, the engine temp gauge reached the hottest temp reading on the gauge. I had to immediately pull over. Upon pulling over I immediately checked the coolant level in the overflow reservoir and it was empty. After refilling with coolant I was able to drive the car home. Over the next few days I monitored the coolant level but at the same time the car was experiencing rough startups and smoke coming out of the exhaust upon startup. Sometimes turning the engine off and restarting it would stop the smoke, but sometimes it wouldn't. I began doing some research and discovered, Technical Service Bulletin (TSB) 19-2346, which explains my exact experience with my 2018 Lincoln MKZ. I have yet to take my car to the dealership for repairs due to the costs that are expected to have this issue resolved. Documents in the legal case, Miller, et al. v. Ford Motor Company (Case No. 2:20-cv-01796) claim that Ford was aware of this defect in their vehicles dating back to 2010. I purchased my 2018 Lincoln MKZ back in 2019.
+
+ODINO 11708544:
+Check engine light came on and stayed on. When using heat for car it was not heating up well or to temp. Got in to be serviced 12/16/25-12/18/25. Replaced a plastic part in engine and said engine was not heating up like it should. Cost $814. Reset check engine light. On 1/2/26 reversed car out of driveway into street and car came to abrupt stop and would not shift into any other gears. Another vehicle was coming up the street and almost collided with us and I could not get my vehicle to move which was blocking the road. Warning message said “Shifter System Malfunction: Service Immediately.” Pushed power button to turn off vehicle. Turned back on and able to get into drive to park back in driveway. Definitely having electrical issues and multiple problems with car since October 2025 when weather became colder for winter.
+
+ODINO 11736624:
+The head gaskets and turbo supercharger goes out at a certain amount of miles
+
+ODINO 11662577:
+The contact's wife owns a 2018 Honda Accord. The contact stated that while his wife was driving at various speeds, several unknown warning lights were illuminated. The contact stated that the warning lights were illuminated constantly. The vehicle was taken to a local dealer, where it was diagnosed and determined that the fuel system was contaminated with water. The contact stated that the dealer replaced the spark plugs and flushed the fuel system; however, the failure recurred while driving. Additionally, the contact stated that the cruise control mode was no longer functional. The vehicle was taken back to the same dealer, where the contact was informed that further diagnostic testing was needed to determine the cause of the failure. The vehicle was not repaired. The manufacturer was informed of the failure, but the contact had not received a call back. The failure mileage was approximately 66,000.
+
+ODINO 11641075:
+The 12 volt battery keeps dying something keeps draining the battery down I've ha this vehicle to the dealership several times and I'am still having problems
+
+ODINO 11706199:
+I brought a 2025 THOR RV Geneva VS24, VIN: [XXX] . THOR and Blue Compass RV drove this RV for 2046 miles with the headlights not working, a bad headlight relay was found by Ford, the part is a THOR relay. This is a road safely issue driving roads without headlights. Second issue; I have to disconnect the smoke alarm to use the stove top, THOR didn't install a exhaust fan/vent to get rid of smoke when cooking. Third issue; The engine cover seal was not in place allowing heat and engine fumes to enter the driver cab area. Fourth issue: Windshield not installed correctly at factory, it was leaking water through the upper part of the windshield, the windshield could fall off the RV while driving down the road, a bracket was not installed correctly per Blue Compass RV shop. INFORMATION REDACTED PURSUANT TO THE FREEDOM OF INFORMATION ACT (FOIA), 5 U.S.C. 552(B)(6)
+
+ODINO 11765474:
+Less than 6 month old 2025 Honda Civic Type R, with structural issues. hatchback holding water after it rains and rear passenger door doing the same. Rear hatch has condensentation on inside window anytime it rains. They want a $160 diagnostic fee to look at it for something that clearly is a warranty covered issue.
+
+ODINO 11669601:
+For the third time now, my steering has locked up and sent my 2025 Acura RDX into limp mode. It is a major safety concern because the car steering locks up and or tries to turn. The first time it occured I almost went into a field because the car was trying to turn right while in the middle of a LH corner at 55mph. The second time was on a country road at around 40-50mph with no shoulder, and this most recent time on a straight country road at 50mph. Two times it has been towed to the nearest dealer and Acura has made major component replacements, including the engine wiring harness, and steering system twice now. I have opened a case with Acura stating the severity of safety concerns I have for myself, my family and other drivers on the road. If someone is not prepared to fight the steering and or strong enough it could very likely cause a crash and injuries. At this point, I don't believe Acura knows exactly what the issue is, since they are making the same repair as they did the first time. There are also other reports of this exact issue being reported online, specific to the 2025 model year.
+
+ODINO 11700065:
+Today 11/18/25 I entered my car, closed driver door when back window shattered. This is the second time this has happened. I did not report the first time but after reading up on this I realized this is a recurring problem with Acura RDX.
+
+ODINO 11772131:
+The car stalls for no reason at various speeds. So far, the car will restart but I’m obviously concerned about damage to the engine and the safety of passengers when this happens at high speeds. The symptoms appear consistent with the engine recall for faulty piston rings but my vin # is not listed in the recall. I believe the recall should be extended to other vin #’s as others are reporting similar issues and their vin is also not in the recall list. It is available for inspection by Kia.
+
+ODINO 11730967:
+Front strap on fuel tank is broken. It is a danger and being held in place by ratchet straps. It is also sagging.
+
+ODINO 11647478:
+Touchscreen has the "ghost screen" problem. It has gotten progressively worse over the last year. The Mazda dealership did a firmware update about 2 years ago and that didn't help. Now the screen thinks it's being pressed constantly in the same spot so it just beeps over and over again. If I'm not on my radio, it will hit things like safety settings, emergency contacts, etc. so I have to leave my radio on all the time. I've researched this issue and it's well-known. A recall was issued for 2014-2016 models but not for anything after that.
+
+ODINO 11682370:
+Was driving my 2012 Honda CRV home from the store when the AWD light came on. By the time I got it home another light came on EPS. When I got out I noticed the drivers side rear tire looked tilted. Upon further inspection I could see that the control arm had fallen down along with the whole trailing arm from rust. After investigating I learned that there was a recall for this exact thing but only for 2007-2011 models. I called Honda and they told me to get it to a Honda dealership for diagnosis report so I haf it towed there. They said that if ut were the same issue as the recall that they could make an exception after a case manager reviewed everything. The Honda dealership documented that the rust on the underrails of the frame were critical for the overall integrity and safety of the car and that the control arms were rusted and broken through. When I sent everything to Honda, they said that since my vin was not part of the recall there was nothing they would do for me. There are many more complaints regarding this exact issue for the 2012 models and something needs done before lives are lost. My daughter and I were leaving for a trip the next morning and had I not decided to take my car to the store the night before we would have been on the interstate when the trailing arm and control arm broke and fell which would have been catastrophic while driving at interstate speed, from what I understand. I have only had my 2012 Honda CRV for 3 months and it only has 120k miles on it. These models need a recall ASAP as they are extremely dangerous!

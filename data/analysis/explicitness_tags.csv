@@ -1,0 +1,60 @@
+ODINO,group,tag,reason
+11774298,POWER TRAIN,named,recall text names loss of signal from the transmission output shaft speed sensor
+11634455,POWER TRAIN,named,diagnosed with transmission failure
+11719097,ENGINE,named,cracked intercooler boost tube/hose named as cause of power loss
+11683358,POWER TRAIN,named,bad lead frame in transmission confirmed
+11737465,ELECTRICAL SYSTEM,named,high-voltage battery system failure
+11668619,POWER TRAIN,named,drive shaft disconnected
+11693739,STEERING,named,loss of (electronic) power steering
+11639162,SERVICE BRAKES,named,brake hose ruptured
+11658218,ENGINE,named,lifters failing in the motor
+11656175,POWER TRAIN,named,diagnosed with transmission failure
+11749911,ENGINE,named,mechanic and dealer confirm the engine is bad
+11659263,ENGINE,named,engine seized and needed replacing
+11697910,POWER TRAIN,symptom,gear shifter moved out of park by itself; no part named or diagnosed
+11634013,ENGINE,named,dealership said a replacement engine is needed
+11746304,ENGINE,named,recall: cooling fan fire risk
+11746304,ELECTRICAL SYSTEM,named,dealer confirmed BCM failed
+11672579,ENGINE,symptom,engine cutting out and rough running; the diagnosed part is the fuel pump (not an ENGINE part per rule 6)
+11769052,ENGINE,symptom,engine dies and shakes; no engine part named (fuel pump disputed)
+11706991,POWER TRAIN,symptom,'shift to park' fault; behaviour only
+11633733,ENGINE,named,crankshaft pulley / tensioner / belt failure
+11735199,ENGINE,named,engine failure
+11641039,POWER TRAIN,named,transmission needs replacing
+11691637,ENGINE,named,engine knock; engine replaced under warranty
+11672587,SERVICE BRAKES,named,grinding from the rear brakes; brakes repaired
+11672587,ELECTRICAL SYSTEM,named,rearview camera slow to display
+11743477,ELECTRICAL SYSTEM,named,camera failure message
+11682444,SERVICE BRAKES,named,brakes had crumbled
+11699678,SERVICE BRAKES,named,ABS modulator failed
+11642005,ENGINE,symptom,car stalls; no engine part named (the CVT is the named part)
+11642005,POWER TRAIN,named,CVT gone bad
+11775682,ELECTRICAL SYSTEM,named,hybrid battery is bad
+11780065,ELECTRICAL SYSTEM,named,electronic failure of the audio system
+11780065,FORWARD COLLISION AVOIDANCE,named,collision avoidance failures
+11718189,ENGINE,symptom,car randomly dies
+11718189,POWER TRAIN,symptom,shifts extremely hard; transmission mentioned only as a feeling
+11748744,ENGINE,named,diagnosis confirmed total engine failure
+11777918,ELECTRICAL SYSTEM,symptom,vehicle lost electrical power; no part named as failed
+11691418,POWER TRAIN,symptom,transmission locks up / slips / shifts hard; behaviour only
+11700484,POWER TRAIN,named,metal shavings in the transmission; replacement recommended
+11662811,ELECTRICAL SYSTEM,named,owner attributes it to ignition switch problems
+11776242,ENGINE,named,cylinder head defect causing coolant leaks
+11720266,ENGINE,named,hole in the engine
+11766987,ENGINE,symptom,vehicle shut off while driving
+11766987,STEERING,named,steering recall plus difficult to steer
+11754612,ENGINE,named,engine failure; internal pin missing
+11716173,ENGINE,symptom,intermittent loss of power; parts replaced only while troubleshooting
+11734817,ELECTRICAL SYSTEM,named,internal short circuit in the HVAC system
+11704414,POWER TRAIN,named,message about bad clutch pack plus transmission kicking out of gear
+11691032,ENGINE,symptom,engine dies
+11691032,POWER TRAIN,symptom,shifts from drive to neutral by itself
+11709784,ENGINE,named,coolant leak recall; still leaking
+11746416,POWER TRAIN,named,recall notice (Power Train); no failure experienced
+11688282,ENGINE,symptom,engine shut off while driving
+11755696,ELECTRICAL SYSTEM,named,center touchscreen stopped functioning
+11700247,ENGINE,symptom,engine stalling; the named part is the AC compressor
+11656634,ENGINE,named,known engine defect: coolant intrusion into a cylinder
+11717967,POWER TRAIN,named,lead frame failure on transmission
+11732784,ENGINE,named,valve in cylinder one broken
+11696061,POWER TRAIN,named,mechanic states it is a problem with the transmission

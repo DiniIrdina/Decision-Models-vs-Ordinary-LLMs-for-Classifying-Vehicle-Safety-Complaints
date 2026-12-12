@@ -1,0 +1,3 @@
+A complaint can report problems in several groups, or in none of them.
+Classify what the complaint reports, not the underlying mechanical cause.
+A consequence such as a crash or near-collision is not a system problem. For example, a near-crash does not count as FORWARD COLLISION AVOIDANCE unless that system is described as malfunctioning.

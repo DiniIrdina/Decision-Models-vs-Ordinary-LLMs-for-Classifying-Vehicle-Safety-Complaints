@@ -1,0 +1,24 @@
+ODINO,category,explanation
+11633733,NHTSA under-codes (UNKNOWN OR OTHER),"Crankshaft pulley, tensioner and belt failure with smoke: an engine fault, coded UNKNOWN OR OTHER."
+11700247,NHTSA under-codes (UNKNOWN OR OTHER),Engine stalling caused by an AC compressor/clutch failure; coded UNKNOWN OR OTHER.
+11746304,NHTSA under-codes,"Cooling-fan fire-risk recall (engine cooling); NHTSA codes only ELECTRICAL SYSTEM (the failed BCM)."
+11642005,NHTSA under-codes,Car stalls on hills (ENGINE by rule 5) besides the CVT fault; NHTSA codes POWER TRAIN only.
+11691032,NHTSA under-codes,'Then Engine dies' after the shift to neutral; NHTSA codes POWER TRAIN only.
+11732784,NHTSA neighbouring-group coding,Broken valve in cylinder one (an engine fault) coded POWER TRAIN instead of ENGINE.
+11688282,NHTSA neighbouring-group coding,"Engine shut off while driving; NHTSA adds POWER TRAIN (and FUEL/PROPULSION), the narrative names no transmission problem."
+11706991,Different reading of a symptom-only text,"'Shift to park' fault: reference POWER TRAIN; NHTSA codes ELECTRICAL, STEERING and SERVICE BRAKES (presumably the consequences: car can't be moved or steered)."
+11672587,Taxonomy mismatch (camera),Slow rear-view camera: ELECTRICAL in our rule 7; NHTSA files cameras under BACK OVER PREVENTION (not mapped).
+11743477,Taxonomy mismatch (camera),Rear-view camera failure: same as 11672587.
+11716173,Taxonomy mismatch (fuel/propulsion),Intermittent loss of propulsion: ENGINE by our rule 6; NHTSA codes FUEL/PROPULSION SYSTEM and VEHICLE SPEED CONTROL (not mapped).
+11780065,Taxonomy mismatch (ADAS),"'Collision Avoidance and Lane Mitigation failures': FCA in our reference; NHTSA codes LANE DEPARTURE: WARNING, ELECTRICAL and UNKNOWN."
+11704414,Taxonomy mismatch (ADAS),NHTSA adds FORWARD COLLISION AVOIDANCE: ADAPTIVE CRUISE CONTROL and blind-spot detection; the narrative is a transmission complaint (ACC presumably from codes or the vehicle file).
+11670425,Taxonomy mismatch (ADAS),Adaptive cruise control disengages: NHTSA files ACC under FORWARD COLLISION AVOIDANCE; our definition (warning and AEB) does not include it.
+11697194,Taxonomy mismatch (ADAS),Full Self-Driving turned into a parked car: NHTSA codes ELECTRICAL SYSTEM:ADAS:AUTONOMOUS/SELF DRIVING; not one of our six groups (rule 10).
+11773259,NHTSA codes a non-malfunction,Odometer fraud (mileage rolled back) coded ELECTRICAL SYSTEM:INSTRUMENT PANEL:SPEEDOMETER/ODOMETER; nothing malfunctions.
+11777902,NHTSA codes a consequence,Engine-bay fire after hitting a deer coded ENGINE; by rule 3 a consequence of the crash is not a system problem.
+11642389,NHTSA knows more than the text,"The narrative mentions an unspecified safety recall only; NHTSA codes STEERING, presumably from the VIN and recall records."
+11673419,Rule-based difference (fuel part),Fuel-pump recall that 'can cause a lack of power' (not experienced); rule 6: fuel parts are not ENGINE alone. NHTSA codes ENGINE and FUEL/PROPULSION.
+11775682,Rule-based difference (hybrid battery),Hybrid battery failure: ELECTRICAL in the reference; NHTSA also codes ENGINE (and FUEL/PROPULSION).
+11662811,Rule-based difference (no-start),"Car won't start, ignition switch suspected: ELECTRICAL in the reference; NHTSA also codes ENGINE."
+11693739,Boundary case (electronic power steering),Loss of electronic power steering: STEERING in both; NHTSA also codes ELECTRICAL. Valen and Qwen (thinking off) also say ELECTRICAL.
+11718189,Boundary case (annotation change),"'Numerous low voltage codes': I changed Claude's Uncertain to No for ELECTRICAL; NHTSA codes ELECTRICAL, as do Valen and Qwen (thinking off)."

@@ -1,0 +1,6 @@
+ENGINE: Engine or engine-cooling problems.
+POWER TRAIN: Transmission, clutch, driveline or electric-drive-unit problems.
+SERVICE BRAKES: Conventional braking or ABS problems.
+STEERING: Steering-system problems.
+ELECTRICAL SYSTEM: Explicitly reported battery, wiring or electronic-system problems.
+FORWARD COLLISION AVOIDANCE: Collision-warning or automatic-emergency-braking problems.
