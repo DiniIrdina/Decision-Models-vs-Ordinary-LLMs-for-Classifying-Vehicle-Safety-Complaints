@@ -2,6 +2,8 @@
 
 In this project I compare a decision model, **Valen-Decision-1.5-2B**, with an ordinary LLM from the same base family, **Qwen3.5-2B**. Both models read NHTSA vehicle complaints (received 2025–2026) and have to say which of six component groups each complaint reports a problem with. There's no training: both models stay frozen and I only run inference. I ran everything on my MacBook Pro (Apple M4 Max, PyTorch with MPS).
 
+The link to the dataset: https://drive.google.com/file/d/1pJqhulJ2rFHoO6TOvcw1KXfClqJJ1JlC/view?usp=drive_link
+
 ## Main results (80 test complaints, compared with my own frozen labels)
 | Condition | Micro-F1 | Exact match | Seconds per complaint |
 |---|---|---|---|
